@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mohamad Al-yassin | Portfölj</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        barcaBlau: '#004d98',
+                        barcaGrana: '#a50044',
+                        barcaGold: '#edbb00',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .fade-in {
+            animation: fadeIn 1s ease-in;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        /* Gradient bakgrund för Hero-sektionen */
+        .barca-gradient {
+            background: linear-gradient(135deg, #004d98 0%, #a50044 100%);
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-900 font-sans leading-normal tracking-normal">
+
+    <!-- Header / Navigation -->
+    <header class="bg-white shadow-md border-b-4 border-barcaGold sticky top-0 z-50">
+        <nav class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="text-2xl font-bold text-barcaBlau">Mohamad <span class="text-barcaGrana">Al-yassin</span></div>
+            <div class="hidden md:flex space-x-8">
+                <a href="index.html" class="text-barcaBlau font-bold border-b-2 border-barcaBlau">Hem</a>
+                <a href="cv.html" class="hover:text-barcaGrana transition font-semibold">CV</a>
+                <a href="gymnasiearbete.html" class="hover:text-barcaGrana transition font-semibold">Gymnasiearbete</a>
+                <a href="games.html" class="hover:text-barcaGrana transition font-semibold">Mina Spel</a>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="barca-gradient text-white py-24 px-6 text-center fade-in">
+        <div class="container mx-auto">
+            <h1 class="text-5xl md:text-7xl font-extrabold mb-6 tracking-tight">Mohamad Al-yassin</h1>
+            <p class="text-xl md:text-2xl text-gray-100 mb-10 max-w-3xl mx-auto font-light">
+                Välkommen till min officiella hemsida. Här hittar du mitt CV, mitt gymnasiearbete och mina egenutvecklade spel.
+            </p>
+            <div class="flex justify-center">
+                <a href="#projects" class="bg-barcaGold text-barcaBlau px-10 py-4 rounded-full font-black hover:bg-yellow-400 transition shadow-2xl uppercase tracking-wider">
+                    Utforska Projekt
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Navigation Cards Section -->
+    <section id="projects" class="container mx-auto px-6 py-20">
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-10">
+            
+            <!-- CV Card -->
+            <a href="cv.html" class="block group">
+                <div class="bg-white p-10 rounded-3xl shadow-lg border-b-8 border-barcaBlau transition transform group-hover:-translate-y-3 group-hover:shadow-2xl">
+                    <div class="bg-blue-100 w-16 h-16 rounded-full flex items-center justify-center mb-6">
+                        <span class="text-3xl">📄</span>
+                    </div>
+                    <h2 class="text-2xl font-bold mb-3 text-barcaBlau">Mitt CV</h2>
+                    <p class="text-gray-600 leading-relaxed">Se min utbildningshistorik, arbetslivserfarenhet och tekniska kompetenser.</p>
+                    <div class="mt-6 text-barcaBlau font-bold flex items-center group-hover:translate-x-2 transition-transform">
+                        Läs mer <span class="ml-2">→</span>
+                    </div>
+                </div>
+            </a>
+
+            <!-- Gymnasiearbete Card -->
+            <a href="gymnasiearbete.html" class="block group">
+                <div class="bg-white p-10 rounded-3xl shadow-lg border-b-8 border-barcaGrana transition transform group-hover:-translate-y-3 group-hover:shadow-2xl">
+                    <div class="bg-red-100 w-16 h-16 rounded-full flex items-center justify-center mb-6">
+                        <span class="text-3xl">🎓</span>
+                    </div>
+                    <h2 class="text-2xl font-bold mb-3 text-barcaGrana">Gymnasiearbete</h2>
+                    <p class="text-gray-600 leading-relaxed">Mitt vetenskapliga arbete och slutprojekt från gymnasietiden.</p>
+                    <div class="mt-6 text-barcaGrana font-bold flex items-center group-hover:translate-x-2 transition-transform">
+                        Visa arbete <span class="ml-2">→</span>
+                    </div>
+                </div>
+            </a>
+
+            <!-- Games Card -->
+            <a href="games.html" class="block group">
+                <div class="bg-white p-10 rounded-3xl shadow-lg border-b-8 border-barcaGold transition transform group-hover:-translate-y-3 group-hover:shadow-2xl">
+                    <div class="bg-yellow-100 w-16 h-16 rounded-full flex items-center justify-center mb-6">
+                        <span class="text-3xl">🎮</span>
+                    </div>
+                    <h2 class="text-2xl font-bold mb-3 text-gray-800">Mina Spel</h2>
+                    <p class="text-gray-600 leading-relaxed">Här hittar du spel som jag har programmerat. Bara att börja spela!</p>
+                    <div class="mt-6 text-gray-800 font-bold flex items-center group-hover:translate-x-2 transition-transform">
+                        Spela nu <span class="ml-2">→</span>
+                    </div>
+                </div>
+            </a>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-barcaBlau text-white py-16 border-t-8 border-barcaGrana">
+        <div class="container mx-auto px-6 text-center">
+            <div class="text-3xl font-bold mb-6">Mohamad <span class="text-barcaGold">Al-yassin</span></div>
+            <p class="text-blue-200 mb-8 max-w-md mx-auto">Tack för besöket på min hemsida. Visca el Barça!</p>
+            <div class="pt-8 border-t border-blue-800 text-sm text-blue-300">
+                © 2024 • Skapad av Mohamad Al-yassin
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
